@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposal Permintaan Maaf - Dian Elisabet</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Alice&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #c5a059;
+            --royal-red: #8b0000;
+            --parchment: #fdfaf1;
+            --text-color: #2c3e50;
+        }
+
+        body, html {
+            margin: 0; padding: 0; height: 100%;
+            font-family: 'Alice', serif;
+            background-color: var(--parchment);
+            color: var(--text-color);
+            overflow: hidden;
+        }
+
+        .section {
+            height: 100vh; width: 100%;
+            display: flex; flex-direction: column;
+            justify-content: center; align-items: center;
+            text-align: center; padding: 20px; box-sizing: border-box;
+            background: radial-gradient(circle, #ffffff 0%, #f3e9d2 100%);
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            color: var(--royal-red);
+            margin: 10px 0;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .name-label {
+            font-family: 'Cinzel', serif;
+            font-size: 1.4rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .photo-container {
+            width: 250px; height: 350px;
+            border: 5px double var(--gold);
+            border-radius: 120px 120px 10px 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            margin-bottom: 20px;
+            background-color: #eee;
+        }
+
+        .photo-container img {
+            width: 100%; height: 100%;
+            object-fit: cover; display: block;
+        }
+
+        .content-box {
+            max-width: 550px;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 35px; border-radius: 15px;
+            line-height: 1.8; font-size: 1.1rem;
+            border-top: 2px solid var(--gold);
+            border-bottom: 2px solid var(--gold);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            max-height: 50vh;
+            overflow-y: auto;
+        }
+
+        /* Style Khusus Episode 3 */
+        .special-container {
+            display: flex;
+            align-items: center;
+            max-width: 700px;
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 2px solid var(--gold);
+        }
+
+        .special-photo {
+            width: 250px;
+            height: 350px;
+            /* Tanpa bingkai di bagian kanan sesuai permintaan */
+            border-right: none;
+        }
+
+        .special-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .special-text {
+            flex: 1;
+            padding: 25px;
+            text-align: left;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .btn-container { display: flex; gap: 15px; margin-top: 30px; }
+
+        .btn {
+            padding: 12px 25px;
+            background-color: var(--royal-red);
+            color: white; border: 1px solid var(--gold);
+            cursor: pointer; font-family: 'Cinzel', serif;
+            font-size: 0.75rem; letter-spacing: 2px;
+            transition: all 0.3s; text-transform: uppercase;
+        }
+
+        .btn-back { background-color: transparent; color: var(--text-color); border: 1px solid var(--gold); }
+        .btn:hover { background-color: var(--gold); color: white; transform: translateY(-3px); }
+        .hidden { display: none; }
+        .fade-in { animation: fadeInEffect 0.8s ease-in-out; }
+
+        @keyframes fadeInEffect {
+            from { opacity: 0; transform: scale(0.98); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <section id="eps-0" class="section fade-in">
+        <div class="photo-container">
+            <img src="https://i.ibb.co.com/svXFmXhM/dian.jpg" alt="Dian Elisabet">
+        </div>
+        <h1>Proposal Permintaan Maaf</h1>
+        <div class="name-label">From Samudra 
+        to Dian Elisabet</div>
+        <button class="btn" onclick="goTo(1)">silahkan masuk incess</button>
+    </section>
+
+    <section id="eps-1" class="section hidden">
+        <div class="special-container">
+            <div class="special-photo">
+                <img src="https://i.ibb.co.com/twd233Nz/Whats-App-Image-2026-03-13-at-21-12-08.jpg"alt="Dian Episode 3">
+            </div>
+            <div class="special-text">
+                Halo Dian Elisabet, sebelumnya aku mau minta maaf sama hal yang barusan terjadi juga aku minta maaf aku lagi ngirim ini ke kau karena aku tau kau butuh waktu buat ngeredam emosi.(gambar hanyalah pemanis)
+            </div>
+        </div>
+        <div class="btn-container">
+            <button class="btn btn-back" onclick="goTo(0)">Kembali</button>
+            <button class="btn" onclick="goTo(2)">Episode 1</button>
+        </div>
+    </section>
+
+    <section id="eps-2" class="section hidden">
+        <div class="special-container">
+            <div class="special-photo">
+                <img src="https://i.ibb.co.com/99dntzNX/Whats-App-Image-2026-03-13-at-16-09-17.jpg"alt="Dian Episode 3">
+            </div>
+            <div class="special-text">
+                 Aku tau kau pasti risih sama kaya gtu tadi, aku tau kau pernah cerita deket sama org dan ya sempet di stalking sama mantannya trs kau cut off kan tapi tolong banget percayalah sama aku, aku bakal beda sama org yang kau kenal2 sebelumnya.Aku mohon banget plis baca hal2 yang pengen aku sampein ke kau.
+            </div>
+        </div>
+        <div class="btn-container">
+            <button class="btn btn-back" onclick="goTo(1)">Kembali</button>
+            <button class="btn" onclick="goTo(3)">Episode 2</button>
+        </div>
+    </section>
+
+    <section id="eps-3" class="section hidden">
+        <div class="special-container">
+            <div class="special-photo">
+                <img src="https://i.ibb.co.com/WWGtqCZG/Screenshot-2026-03-13-181042-imgupscaler-ai-V1-Fast-2-K.jpg"alt="Dian Episode 3">
+            </div>
+            <div class="special-text">
+                 Disini awal mula kau dan aku jadi kita. Aku mungkin awalnya cuma pengen punya mutualan tapi yan aku gatau sama perasaanku yan, kau masuk seakan akan ngasih sesuatu yang berarti ke aku yan. Aku senang kau selalu yang selalu seru pas kita dm2 di tiktok, rasanya kaya aku lagi dibawa ke new journey.(kalo ini emang manis izin)
+            </div>
+        </div>
+        <div class="btn-container">
+            <button class="btn btn-back" onclick="goTo(2)">Kembali</button>
+            <button class="btn" onclick="goTo(4)">Episode 3</button>
+        </div>
+    </section>
+
+    <section id="eps-4" class="section hidden">
+        <div class="special-container">
+            <div class="special-photo">
+                <img src="https://i.ibb.co.com/v6VN7fwH/Whats-App-Image-2026-03-13-at-16-09-06.jpg"alt="Dian Episode 3">
+            </div>
+            <div class="special-text">
+                Streak tiktok kita mungkin jadi gambaran gimana awal perjalanan antara kita yan. Aku inget banget kau kepo sama aku sampe kau blok aku juga dan aku nyoba buat nyari kau lagi pake akun satunya yan. 
+            </div>
+        </div>
+        <div class="btn-container">
+            <button class="btn btn-back" onclick="goTo(3)">Kembali</button>
+            <button class="btn" onclick="goTo(5)">Episode 4</button>
+        </div>
+    </section>
+
+
+    <section id="eps-5" class="section hidden">
+        <div class="content-box">Terus ya singkat cerita aku bisa yakinin kau lagi buat kita lanjut dm2an lagi kan yan, aku coba buat ngidupin api kita lagi kan yan. Dm kita lanjut sampe dititik kau ngerasa takut buat naruh perasaan lebih dalem ke aku kan dan diposisi itu kau ngeblok 2 akun tiktokku kan yan tapi yan dititik itu aku bener2 takut banget buat kehilangan.</div>
+        <div class="btn-container"><button class="btn btn-back" onclick="goTo(4)">Kembali</button><button class="btn" onclick="goTo(6)">Episode 5</button></div>
+    </section>
+
+    <section id="eps-6" class="section hidden">
+        <div class="content-box">Dititik itu aku sadar ini bukan semata2 perasaan yang biasa, ada something yang lebih. Aku cari ig kau, aku gambling di situ yan semisal aku ga ngedm kau di ig aku bakal kehilangan kau selamanya dan mungkin gaakan ada lagi elisandra.</div>
+        <div class="btn-container"><button class="btn btn-back" onclick="goTo(5)">Kembali</button><button class="btn" onclick="goTo(7)">Episode 6</button></div>
+    </section>
+
+    <section id="eps-7" class="section hidden">
+        <div class="content-box">Pelan2 aku coba buat ngeyakinin kau, hati ke hati aku coba buat ngilangin sepenuhnya ketakutan yang kau rasa dari yang kita beda agama, beda suku sampe beda pulau.</div>
+        <div class="btn-container"><button class="btn btn-back" onclick="goTo(6)">Kembali</button><button class="btn" onclick="goTo(8)">Episode 7</button></div>
+    </section>
+
+    <section id="eps-8" class="section hidden">
+        <div class="content-box">Aku coba semuanya semaksimal mungkin buat kau bisa yakin kalo aku emang setulus itu yan dan ya puji Tuhan untungnya kita bisa sama2 nemuin titik tengahnya yan, kita saling ngasih kesempatan satu sama lain. Trs kita lanjut sampe ke wa, chat kita makin intens dan ya kita udh sering call sama ngasih kabar satu sama lain.</div>
+        <div class="btn-container"><button class="btn btn-back" onclick="goTo(7)">Kembali</button><button class="btn" onclick="goTo(9)">Episode 8</button></div>
+    </section>
+
+    <section id="eps-9" class="section hidden">
+        <div class="special-container">
+            <div class="special-photo">
+                <img src="https://i.ibb.co.com/hRVjSvhN/Whats-App-Image-2026-03-13-at-16-09-16.jpg"alt="Dian Episode 3">
+            </div>
+            <div class="special-text">
+               Kita lanjut sampe ke wa, chat kita makin intens dan ya kita udh sering call sama ngasih kabar satu sama lain dan hari ini yan kita balik lagi ke titik yang kita berdua gasuka, kau ke ganggu sama tingkah mantanku dan temennya yang stalking kau sedangkan aku yang balik lagi takut bakal kehilangan kau kesekian kaliny.
+            </div>
+        </div>
+        <div class="btn-container">
+            <button class="btn btn-back" onclick="goTo(8)">Kembali</button>
+            <button class="btn" onclick="goTo(10)">Episode 9</button>
+        </div>
+    </section>
+    
+    <section id="eps-10" class="section hidden">
+        <div class="content-box">Yan, detik ini juga aku bertekad buat gakaan ngelepas kau lagi, aku pengen ada aku di setiap senang dan susahmu, aku mau ketika kau tempatinku disetiap hal2 kecil yang kau lakuin sampe mungkin hal2 besar di hidup kau, i love everything about u.</div>
+        <div class="btn-container"><button class="btn btn-back" onclick="goTo(9)">Kembali</button><button class="btn" onclick="goTo(11)">Episode 10</button></div>
+    </section>
+    
+    <section id="eps-11" class="section hidden">
+        <div class="special-container">
+            <div class="special-photo">
+                <img src="https://i.ibb.co.com/QFr2q3pn/Whats-App-Image-2026-03-13-at-21-26-03-1.jpg"alt="Dian Episode 3">
+            </div>
+            <div class="special-text">
+                 Mungkin lirik ini bisa ngasih gambaran apa yang mau aku sampein
+            </div>
+        </div>
+        <div class="btn-container">
+            <button class="btn btn-back" onclick="goTo(10)">Kembali</button>
+            <button class="btn" onclick="goTo(12)">Episode 11</button>
+        </div>
+    </section>
+    
+    <section id="eps-12" class="section hidden">
+        <div class="special-container">
+            <div class="special-photo">
+                <img src="https://i.ibb.co.com/KcYcPrLk/Whats-App-Image-2026-03-13-at-16-09-17-1.jpg"alt="Dian Episode 3">
+            </div>
+            <div class="special-text">
+                Yan, aku udah bilang jg ke masa lalu aku untuk jangan lagi stalking tentang kau, aku jg bilang ke dia kalo aku udah punya tujuan buat digapai dan aku bilang ke dia kalo jalan kita udh beda juga aku udh ada org yang bakalan nemenin my new journey.(btw yang di foto parfum yee)
+            </div>
+        </div>
+        <div class="btn-container">
+            <button class="btn btn-back" onclick="goTo(11)">Kembali</button>
+            <button class="btn" onclick="goTo(13)">Episode 12</button>
+        </div>
+    </section>
+    
+    <section id="eps-13" class="section hidden">
+        <div class="content-box">Aku pastiin yan dia gaakan stalking kau lagi yan dan semisal iya aku bakal bener2 ngomong yang serius ke dia aku bakal cut off semuanya.</div>
+        <div class="btn-container"><button class="btn btn-back" onclick="goTo(12)">Kembali</button><button class="btn" onclick="goTo(14)">Episode 13</button></div>
+    </section>
+    
+        <section id="eps-14" class="section hidden">
+        <div class="content-box">Aku ude gabisa lagi yan ditinggalin kau, doa novena kmrn malem aku ngerasa bener2 seneng ya karena pada akhirnya aku bisa berdoa bareng sama someone i love. Maaf yan kalo mungkin aku berlebihan, maaf mungkin aku egois dengan semua hal ini tapi yan, perasaanku tulus apa adanya percayalah.</div>
+        <div class="btn-container"><button class="btn btn-back" onclick="goTo(13)">Kembali</button><button class="btn" onclick="goTo(15)">Episode 14</button></div>
+    </section>
+    
+    <section id="eps-15" class="section hidden">
+        <div class="special-container">
+            <div class="special-photo">
+                <img src="https://i.ibb.co.com/278fyTsX/Whats-App-Image-2026-03-13-at-19-27-47.jpg"alt="Dian Episode 3">
+            </div>
+            <div class="special-text">
+                Pap2 ini, kabar yang kau selalu kasih ke aku, aku slalu demen apapun itu kalo itu kau.
+            </div>
+        </div>
+        <div class="btn-container">
+            <button class="btn btn-back" onclick="goTo(14)">Kembali</button>
+            <button class="btn" onclick="goTo(16)">Episode 15</button>
+        </div>
+    </section>
+    
+        <section id="eps-16" class="section hidden">
+        <div class="content-box">Aku pengen ada kata “kita” lagi, bukan sebagai dua insan yang saling menjauh</div>
+        <div class="btn-container"><button class="btn btn-back" onclick="goTo(15)">Kembali</button><button class="btn" onclick="goTo(17)">Episode 16</button></div>
+    </section>
+
+    <section id="eps-17" class="section hidden">
+        <div class="content-box">Aku udah doa novena dan semoga bunda maria dengerin permintaanku yan.</div>
+        <div class="btn-container"><button class="btn btn-back" onclick="goTo(16)">Kembali</button><button class="btn" onclick="goTo(18)">Episode 17</button></div>
+    </section>
+    
+    <section id="eps-18" class="section hidden">
+        <div class="content-box">Bawa perasaan dan logika kau lagi yan, tolong pertimbangin lagi hal2 ini lagi, aku gamau kehilangan untuk kesekian kali</div>
+        <div class="btn-container"><button class="btn btn-back" onclick="goTo(17)">Kembali</button><button class="btn" onclick="goTo(19)">Episode 18</button></div>
+    </section>
+
+    <section id="eps-19" class="section hidden">
+        <div class="content-box">
+            <p style="font-weight: bold; color: var(--royal-red);">(For me, for u, for us)</p>
+            Please forgive me. Buka blokiran ya yan, kita bisa kok obrolin dulu
+        </div>
+        <h1 style="margin-top: 30px;">Kresek biru kemarin jangan lupa ya hehe</h1>
+        <div class="btn-container"><button class="btn btn-back" onclick="goTo(18)">Kembali</button></div>
+    </section>
+
+    <script>
+        function goTo(id) {
+            document.querySelectorAll('.section').forEach(s => s.classList.add('hidden'));
+            const target = document.getElementById('eps-' + id);
+            if (target) {
+                target.classList.remove('hidden');
+                void target.offsetWidth; 
+                target.classList.add('fade-in');
+            }
+        }
+    </script>
+</body>
+</html>
